@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Saara Z Campos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #e5e7eb;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --h3_accent: #0e76a3;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    header {
+      padding: 2.5rem 1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.4rem;
+    }
+
+    .lang-buttons button {
+      margin: 0.3rem;
+      padding: 0.4rem 0.8rem;
+      border: none;
+      border-radius: 6px;
+      background: var(--accent);
+      color: #000;
+      cursor: pointer;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 2rem 1rem;
+    }
+
+    .box {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1.2rem;
+    }
+
+    h2 {
+      margin-bottom: 0.5rem;
+      border-left: 4px solid var(--accent);
+      padding-left: 0.5rem;
+    }
+
+    h3 {
+      padding-left: 0.5rem;
+      margin-top: 1rem;
+      margin-bottom: 0.3rem;
+      color: var(--h3_accent);
+    }
+
+    img {
+      max-width: 100%;
+      border-radius: 8px;
+      margin-top: 0.5rem;
+    }
+
+    .skills ul,
+    .known_Programs ul,
+    .languages ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 0.5rem;
+      list-style: none;
+    }
+
+    .experience ul {
+      display: grid;
+      gap: 0.5rem;
+      list-style: none;
+    }
+
+    .skills li,
+    .known_Programs li,
+    .languages li,
+    .experience li {
+      background: #020617;
+      padding: 0.5rem;
+      border-radius: 6px;
+      text-align: center;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+
+    .project {
+      background: #020617;
+      padding: 1rem;
+      border-radius: 8px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.2rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1 data-i18n="name"></h1>
+    <p data-i18n="subtitle"></p>
+    <div class="lang-buttons">
+      <button onclick="setLang('pt')">🇧🇷 PT</button>
+      <button onclick="setLang('en')">🇺🇸 EN</button>
+      <button onclick="setLang('es')">🇪🇸 ES</button>
+    </div>
+  </header>
+
+  <section>
+    <div class="box about">
+      <h2 data-i18n="about_title"></h2>
+      <p data-i18n="about_text"></p>
+    </div>
+
+    <div class="box experience">
+      <h2 data-i18n="experience_title"></h2>
+
+      <h3 data-i18n="experience_1"></h3>
+
+      <p data-i18n="experience_1_p1"></p>
+      <p data-i18n="experience_1_p2"></p>
+      <p data-i18n="experience_1_p3"></p>
+      <p data-i18n="experience_1_p4"></p>
+
+      <h3 data-i18n="experience_2"></h3>
+      <p data-i18n="experience_2_p1"></p>
+      <p data-i18n="experience_2_p2"></p>
+      <p data-i18n="experience_2_p3"></p>
+      <p data-i18n="experience_2_p4"></p>
+
+      <h3 data-i18n="experience_3"></h3>
+      <p data-i18n="experience_3_p1"></p>
+      <p data-i18n="experience_3_p2"></p>
+      <p data-i18n="experience_3_p3"></p>
+    </div>
+
+    <div class="box skills">
+      <h2 data-i18n="skills_title"></h2>
+      <ul>
+        <li data-i18n="sewing_skill">Estofaria</li>
+        <li data-i18n="furniture_assembly_skill">Montagem de Moveis</li>
+      </ul>
+    </div>
+
+    <div class="box known_Programs">
+      <h2 data-i18n="known_programs_title"></h2>
+      <ul>
+        <li>Corel Draw</li>
+        <li>SketchUp</li>
+        <li>SolidWorks</li>
+        <li>Microsoft Office</li>
+        <li>Promob</li>
+      </ul>
+    </div>
+
+    <div class="box languages">
+      <h2 data-i18n="languages_title"></h2>
+      <ul>
+        <li data-i18n="Portuguese"></li>
+        <li data-i18n="English"></li>
+      </ul>
+    </div>
+
+
+    <div class="box projects">
+      <h2 data-i18n="projects_title"></h2>
+      <div class="projects-grid">
+
+        <div class="project">
+          <h2>Promob</h2>
+          <p data-i18n="project_desc_1_1"></p>
+          <p data-i18n="project_desc_1_2"></p>
+          <p data-i18n="project_desc_1_3"></p>
+          <img src="https://github.com/Saara-Zandora/curr-culo/blob/main/Assets/Promob.jpg.jpeg?raw=true"
+            alt="Promob Project" />
+          <img src="https://github.com/Saara-Zandora/curr-culo/blob/main/Assets/Promob1.jpg.jpeg?raw=true"
+            alt="Promob Project 1" />
+          <img src="https://github.com/Saara-Zandora/curr-culo/blob/main/Assets/Promob2.jpg.jpeg?raw=true"
+            alt="Promob Project 2" />
+          <h2>SketchUp</h2>
+          <p data-i18n="project_desc_2_1"></p>
+          <p data-i18n="project_desc_2_2"></p>
+          <p data-i18n="project_desc_2_3"></p>
+          <p data-i18n="project_desc_2_4"></p>
+          <img
+            src="https://github.com/Saara-Zandora/curr-culo/blob/main/Assets/Arm%C3%A1rio%20Sketch%20Up%20monocrom%C3%A1tico.jpg.jpeg?raw=true"
+            alt="SketchUp Project" />
+          <img
+            src="https://github.com/Saara-Zandora/curr-culo/blob/main/Assets/Arm%C3%A1rio%20Sketch%20Up.jpg.jpeg?raw=true"
+            alt="SketchUp Project 1" />
+          <h2>SolidWorks</h2>
+          <p data-i18n="project_desc_3_1"></p>
+          <p data-i18n="project_desc_3_2"></p>
+          <p data-i18n="project_desc_3_3"></p>
+          <img src="https://github.com/Saara-Zandora/curr-culo/blob/main/Assets/SolidWork%202.JPG.jpeg?raw=true"
+            alt="SolidWorks Project 1" />
+        </div>
+      </div>
+    </div>
+
+
+    <div class=" box contact">
+      <h2 data-i18n="contact_title"></h2>
+      <a href="tel:+54993310375">Cell. (54) 9 9331-0375</a>
+      <br />
+      <a href="mailto:saara.zanda30@gmail.com">G-mail: saara.zanda30@gmail.com</a>
+      <br />
+      <a href="https://github.com/Saara-Zandora" target="_blank">GitHub: github.com/Saara-Zandora</a>
+      <br />
+      <a href="https://www.linkedin.com/in/saara-zandora/" target="_blank">LinkedIn:
+        linkedin.com/in/saara-zandora/</a>
+    </div>
+  </section>
+
+  <footer data-i18n="footer">© 2026 • Saara Z Campos</footer>
+
+  <script>
+    const translations = {
+      pt: {
+        // Header
+        name: "Saara Z Campos",
+        subtitle: "Designer • Marceneira",
+
+        // About
+        about_title: "Sobre mim",
+        about_text:
+          "Sou alguém que gosta de aprender, não me limito a não conhecer, tudo depende de estudar, aprender e pôr em prática. Tive poucas oportunidades de estar realmente na área que eu gosto, porém sempre estive disposta a por minhas habilidades e conhecimentos em prática, sempre treinando algo em casa, criando móveis novos, aprendendo um software novo e cada vez mais tentando chegar aonde eu quero chegar.</br> Durante o período que troquei de empresas, usei este tempo para estudar e aprender sempre algo novo, como empreender, criação de projetos (velas, estamparia, croche) e também um amplo estudo na área da beleza como Nails designer, mas nunca deixando de estudar sobre o meu ramo de movelaria.",
+
+        // Experience
+        experience_title: "Experiência Profissional",
+        experience_1:
+          "Gerente Geral ( Dudde Coffe / Beco do Dude ) -  11.2024 / 04.2025",
+        experience_1_p1:
+          "Atendimento ao público em geral.",
+        experience_1_p2:
+          "Abertura e fechamento de loja.",
+        experience_1_p3:
+          "Vendas de cervejas e bombonieres.",
+        experience_1_p4:
+          "Coordenação de equipe.",
+
+        experience_2:
+          "Estofadora ( Saccaro Móveis ) - 09.2022 / 07.2023",
+        experience_2_p1:
+          "Estofamento de Peças ( Cadeiras, sofás, cabeceiras e poltronas).",
+        experience_2_p2:
+          "Corte de espuma e preenchimento.",
+        experience_2_p3:
+          "Montagem de móveis.",
+
+        experience_3:
+          "Secretária (IBAM - Artes Marciais ) -  12.2018 / 07.2019",
+        experience_3_p1:
+          "Abertura e fechamento de loja",
+        experience_3_p2:
+          "Atendimento ao público em geral",
+        experience_3_p3:
+          "Vendas de contratos de serviços",
+
+        // Skills
+        skills_title:
+          "Habilidades",
+        sewing_skill:
+          "Estofaria",
+        furniture_assembly_skill:
+          "Montagem de Móveis",
+
+        // programs
+        known_programs_title:
+          "Programas Conhecidos",
+
+        // languages
+        languages_title:
+          "Idiomas",
+        Portuguese:
+          "Português (Nativo)",
+        English:
+          "Inglês (Intermediário)",
+
+        // projects
+        projects_title: "Projetos",
+        project_desc_1_1: "- Fiz a planta baixa da sala e cozinha de minha casa, seguindo todas as medidas corretamente e disposição de dois móveis.",
+        project_desc_1_2: "- Aprendi a disposição de móveis, mudança de características do produto e apresentação ao cliente",
+        project_desc_1_3: "- Software que tenho conhecimento básico e quero aprender cada vez mais",
+
+        project_desc_2_1: "- Fiz alguns projetos olhando alguns vídeos do YouTube e também medindo móveis da minha casa e fazendo na plataforma.",
+        project_desc_2_2: "- Conhecimento básico e posso ir aprimorando e aprendendo cada vez mais da plataforma.",
+        project_desc_2_3: "- Fiz a criação de um móvel de cozinha com 4 gavetas e 2 portas, seguindo todas as dimensões e tamponamento conforme o projeto sugeria.",
+        project_desc_2_4: "- Software que quero aprender a manusear mais e fazer mais projetos de móveis.",
+
+        project_desc_3_1: "- Software que fiz curso profissionalizante para ter mais conhecimento.",
+        project_desc_3_2: "- Fiz diversas peças da área industrial e aprendi diversas medidas.",
+        project_desc_3_3: "- Não é muito usado na arquitetura ou designer de interiores, mas queria aprender mais sobre.",
+
+        // Contact
+        contact_title: "Contato",
+        footer: "© 2026 • Saara Z Campos",
+      },
+
+      es: {
+        // Header
+        name: "Saara Z Campos",
+        subtitle: "Diseñadora • Carpintera",
+
+        // About
+        about_title: "Sobre mí",
+        about_text:
+          "Soy una persona a la que le gusta aprender. No me limito por no conocer algo; todo depende de estudiar, aprender y ponerlo en práctica. He tenido pocas oportunidades de trabajar realmente en el área que me apasiona, pero siempre he estado dispuesta a aplicar mis habilidades y conocimientos, practicando constantemente en casa, creando nuevos muebles, aprendiendo nuevos programas y esforzándome cada vez más para llegar a donde quiero estar.</br> Durante el período en que cambié de empresas, aproveché ese tiempo para estudiar y aprender cosas nuevas, como emprendimiento, creación de proyectos (velas, estampados y crochet), además de una amplia formación en el área de la belleza como diseñadora de uñas, sin dejar nunca de estudiar sobre el sector del mobiliario.",
+
+        // Experience
+        experience_title: "Experiencia Profesional",
+        experience_1:
+          "Gerente General (Dudde Coffee / Beco do Dude) - 11.2024 / 04.2025",
+        experience_1_p1:
+          "Atención al público en general.",
+        experience_1_p2:
+          "Apertura y cierre de la tienda.",
+        experience_1_p3:
+          "Venta de cervezas y productos de confitería.",
+        experience_1_p4:
+          "Coordinación de equipos.",
+
+        experience_2:
+          "Tapicera (Saccaro Móveis) - 09.2022 / 07.2023",
+        experience_2_p1:
+          "Tapizado de piezas (sillas, sofás, cabeceras y sillones).",
+        experience_2_p2:
+          "Corte y relleno de espuma.",
+        experience_2_p3:
+          "Montaje de muebles.",
+
+        experience_3:
+          "Secretaria (IBAM - Artes Marciales) - 12.2018 / 07.2019",
+        experience_3_p1:
+          "Apertura y cierre de la tienda.",
+        experience_3_p2:
+          "Atención al público en general.",
+        experience_3_p3:
+          "Venta de contratos de servicios.",
+
+        // Skills
+        skills_title: "Habilidades",
+        sewing_skill: "Tapicería",
+        furniture_assembly_skill: "Montaje de Muebles",
+
+        // Programs
+        known_programs_title: "Programas Conocidos",
+
+        // Languages
+        languages_title: "Idiomas",
+        Portuguese: "Portugués (Nativo)",
+        English: "Inglés (Intermedio)",
+
+        // Projects
+        projects_title: "Proyectos",
+
+        project_desc_1_1: "- Realicé el plano de la sala y la cocina de mi casa, siguiendo correctamente todas las medidas y la disposición de dos muebles.",
+        project_desc_1_2: "- Aprendí sobre la distribución de muebles, la modificación de características del producto y la presentación al cliente.",
+        project_desc_1_3: "- Es un software del que tengo conocimientos básicos y quiero seguir aprendiendo cada vez más.",
+
+        project_desc_2_1: "- Realicé algunos proyectos viendo videos de YouTube y también midiendo muebles de mi casa para recrearlos en la plataforma.",
+        project_desc_2_2: "- Tengo conocimientos básicos y puedo seguir mejorando y aprendiendo más sobre la plataforma.",
+        project_desc_2_3: "- Diseñé un mueble de cocina con cuatro cajones y dos puertas, siguiendo todas las dimensiones y acabados según lo indicado en el proyecto.",
+        project_desc_2_4: "- Es un software que quiero aprender a utilizar mejor y con el que deseo realizar más proyectos de mobiliario.",
+
+        project_desc_3_1: "- Realicé un curso profesional para adquirir más conocimientos sobre este software.",
+        project_desc_3_2: "- Diseñé diversas piezas del sector industrial y aprendí diferentes medidas y técnicas de modelado.",
+        project_desc_3_3: "- No es muy utilizado en arquitectura ni en diseño de interiores, pero me gustaría aprender más sobre él.",
+
+        // Contact
+        contact_title: "Contacto",
+        footer: "© 2026 • Saara Z Campos",
+      },
+
+      en: {
+        // Header
+        name: "Saara Z Campos",
+        subtitle: "Designer • Furniture Maker",
+
+        // About
+        about_title: "About Me",
+        about_text:
+          "I am someone who enjoys learning. I do not limit myself because I do not know something; everything depends on studying, learning, and putting it into practice. I have had few opportunities to work directly in the field I am passionate about, but I have always been willing to apply my skills and knowledge, constantly practicing at home, creating new furniture, learning new software, and continuously working toward my goals.</br> During the period when I changed companies, I used that time to study and learn new things, such as entrepreneurship, project creation (candles, printing, and crochet), as well as extensive training in the beauty industry as a nail designer, while never stopping my studies in the furniture-making field.",
+
+        // Experience
+        experience_title: "Professional Experience",
+        experience_1:
+          "General Manager (Dudde Coffee / Beco do Dude) - 11.2024 / 04.2025",
+        experience_1_p1:
+          "Customer service.",
+        experience_1_p2:
+          "Store opening and closing procedures.",
+        experience_1_p3:
+          "Beer and confectionery sales.",
+        experience_1_p4:
+          "Team coordination.",
+
+        experience_2:
+          "Upholsterer (Saccaro Furniture) - 09.2022 / 07.2023",
+        experience_2_p1:
+          "Upholstery of furniture pieces (chairs, sofas, headboards, and armchairs).",
+        experience_2_p2:
+          "Foam cutting and filling.",
+        experience_2_p3:
+          "Furniture assembly.",
+
+        experience_3:
+          "Secretary (IBAM - Martial Arts) - 12.2018 / 07.2019",
+        experience_3_p1:
+          "Store opening and closing procedures.",
+        experience_3_p2:
+          "Customer service.",
+        experience_3_p3:
+          "Service contract sales.",
+
+        // Skills
+        skills_title: "Skills",
+        sewing_skill: "Upholstery",
+        furniture_assembly_skill: "Furniture Assembly",
+
+        // Programs
+        known_programs_title: "Software Skills",
+
+        // Languages
+        languages_title: "Languages",
+        Portuguese: "Portuguese (Native)",
+        English: "English (Intermediate)",
+
+        // Projects
+        projects_title: "Projects",
+
+        project_desc_1_1: "- I created the floor plan for my home's living room and kitchen, following all measurements accurately and arranging two pieces of furniture.",
+        project_desc_1_2: "- I learned about furniture layout, product customization, and client presentations.",
+        project_desc_1_3: "- This is a software I have basic knowledge of and want to keep improving in.",
+
+        project_desc_2_1: "- I created several projects by following YouTube tutorials and by measuring furniture in my home and recreating it on the platform.",
+        project_desc_2_2: "- I have basic knowledge and can continue improving and learning more about the platform.",
+        project_desc_2_3: "- I designed a kitchen cabinet with four drawers and two doors, following all dimensions and finishing details according to the proposed project.",
+        project_desc_2_4: "- This is a software I would like to master further and use for more furniture design projects.",
+
+        project_desc_3_1: "- I completed a professional training course to gain more knowledge of this software.",
+        project_desc_3_2: "- I created various industrial parts and learned many measurement and design techniques.",
+        project_desc_3_3: "- It is not widely used in architecture or interior design, but I would like to learn more about it.",
+
+        // Contact
+        contact_title: "Contact",
+        footer: "© 2026 • Saara Z Campos",
+      },
+
+    };
+
+    document.addEventListener("DOMContentLoaded", () => {
+      const savedLang = localStorage.getItem("lang") || "pt";
+      setLang(savedLang);
+    });
+
+    function setLang(lang) {
+      localStorage.setItem("lang", lang);
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        el.innerHTML = translations[lang][key];
+      });
+    }
+  </script>
+</body>
+
+</html>
